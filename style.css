@@ -1,0 +1,331 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;   
+}
+
+body{
+background: linear-gradient(#9C8CB9,#574c73);
+min-height: 100vh;
+}   
+
+h2{
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+h3{
+color:#ffffff;
+font-size: 20px;
+font-weight: 400;
+letter-spacing: 1px;
+}
+
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 200px ;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/*--------------------header------------------------*/
+header{
+    background-color: #4B3F6E;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 64px;
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.logo{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 30px;
+}
+
+.navigation{
+  z-index: 999;
+  border: 2px solid #ffffff;
+  border-radius: 15px;
+  font-weight: 300;
+}
+
+.navigation a{
+  color:#ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  margin:auto 25px;
+ 
+}
+
+.navigation a:hover{
+    color: #c494cb;
+}
+
+/*-------------------- home main content------------------------*/
+
+.main h2 span{
+    color: #d8b7dd;
+    letter-spacing: 1px;
+    font-size: 60px;
+    font-weight: 600;
+}
+
+
+.main h3{
+margin-top: 10px;
+margin-bottom: 50px;
+}
+
+.main-btn{
+    color: #ffffff;
+    background-color: #d8b7dd;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    display: inline-block;
+    padding: 20px 25px;
+    margin-top: 25px;
+    border-radius: 15px;
+    transition: 0.7s ease;
+}
+
+.main-btn:hover{
+    background-color: #c494cb;
+    transform: scale(1.1);
+}
+
+.home_img{
+   display: flex;        
+   flex-direction: column;  
+   align-items: center;   
+}
+
+.home_img img {      
+    max-width: 430px;  
+    height: 500px;       
+}
+.main figcaption{
+  margin-top: 40px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+
+/*-------------------- about me main content------------------------*/
+
+.about_img{
+   display: flex;        
+   flex-direction: row;  
+   align-items: flex-start;
+   margin-right: 5%;  
+}
+
+.about_img img{       
+    max-width: 480px;   
+    height: 500px;       
+}
+
+.edit-h{
+    font-size: 40px;
+    color: #d8b7dd;
+}
+
+/*-------table content-------*/
+
+.table-container{
+    width: 70%;               
+    margin: 10px auto;         
+    text-align: center;
+    margin-bottom: 200px;
+}
+
+.table1{
+    width: 70%;
+    margin: 0 auto;
+    border-collapse: collapse; 
+}
+
+.table1 th, .table1 td{
+    border: 1px solid #ddd;   
+    padding: 10px;            
+    text-align: left;           
+}
+
+.table1 th{
+    background-color: #4B3F6E;
+    color: white;           
+}
+
+.table1 tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+.table1 tr:hover{
+    background-color: #ddd;   
+}
+
+/*-------------------- gallery main content------------------------*/
+
+.gallery-title{
+    text-align: center;
+    font-size: 40px;
+    color: #d8b7dd;
+    margin-top: 160px; 
+    margin-bottom: -200px; 
+}
+
+.gallery-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;                            
+    padding: 250px;
+}
+
+.gallery-item{
+    background-color: #d8b7dd;          
+    border-radius: 20px;                 
+    padding: 50px;                        
+    overflow: hidden; 
+    width: 100%;                    
+}
+
+.gallery-item img{                     
+    height: 300px; 
+    width: 100%;                   
+    border-radius: 5px;                
+}
+
+.gallery-item:hover{
+    background-color: #ddd; 
+    transform: scale(1.1);  
+}
+
+.gallery-item figcaption{
+    padding: 5px;
+    color: #4B3F6E;                     
+    font-size: 16px;                    
+    font-weight: 500;                   
+}
+
+/*-------------------- contact main content------------------------*/
+
+.contact-img{
+   display: flex;        
+   flex-direction: row;  
+   align-items: flex-start;
+   margin-right: 10%;  
+}
+
+.contact-img img{
+    width: 340px;
+    height: 500px;
+}
+
+/*-------Contact Form--------*/
+.contact-form{
+    flex: 1;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #4B3F6E;  
+}
+
+.contact-form label{
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #000000;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+}
+
+.contact-form button{
+    background-color: #d8b7dd;  
+    color: white;
+    font-size: 16px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-form button:hover{
+    background-color: #c494cb;  
+}
+
+/*--------------------footer content------------------------*/
+
+.footer{
+    background-color: #4B3F6E;
+    color: #ffffff;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.footer-title{
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 50px;
+   
+}
+
+.footer-title span{
+   color:#d8b7dd ;
+}
+
+
+.social-icons a{
+   color: #ffffff;
+   font-size: 30px;
+   margin-right: 20px;
+   margin-left: 20px;
+   text-decoration: none;
+}
+
+.social-icons {
+   margin-bottom: 40px;
+}
+
+.footer-navi a{
+  color:#ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 100px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.footer-navi a:hover{
+    color: #c494cb;
+}
